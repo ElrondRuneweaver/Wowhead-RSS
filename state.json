@@ -11,6 +11,7 @@
   "forum|bugged/missing shaman totems since monday's server chaos": "2026-11-10T19:10:36-06:00",
   "forum|class tuning incoming - 10 november": "2026-11-06T15:12:54-06:00",
   "forum|class tuning incoming - november 10": "2026-11-06T15:11:39-06:00",
+  "forum|class tuning incoming \u2013 december 4, 7": "2026-12-04T13:36:21-06:00",
   "forum|dungeon enemy xp increased - 8 november": "2026-11-08T13:48:33-06:00",
   "forum|dungeon enemy xp increased - november 8": "2026-11-08T13:48:02-06:00",
   "forum|dungeon xp still not enough": "2026-11-10T15:35:31-06:00",
@@ -37,8 +38,6 @@
   "forum|why do i see maybe 8 people inside the main city?": "2026-11-05T00:35:55-06:00",
   "forum|world of warcraft: forever launch time": "2026-11-04T14:10:17-06:00",
   "forum|world of warcraft: forever now live!": "2026-11-04T18:24:25-06:00",
-  "forum|wow forever beta development notes \u2013 updated 3 november": "2026-11-04T13:36:09-06:00",
-  "forum|wow forever beta development notes \u2013 updated november 2": "2026-11-04T13:35:27-06:00",
   "forum|wow forever bug report forum guidelines": "2026-11-05T09:22:45-06:00",
   "forum|wow: forever hotfixes - november 11, 2026": "2026-11-12T13:10:52-06:00",
   "forum|wow: forever\u2013 watch forging forever": "2026-11-05T18:06:18-06:00",
@@ -121,6 +120,7 @@
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/645939": "2026-11-25T19:36:35+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/645966": "2026-11-25T20:32:02+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/647931": "2026-12-03T19:31:04+00:00",
+  "https://www.wowhead.com/forever/blue-tracker/topic/eu/648194": "2026-12-04T19:47:48+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2360696": "2026-11-12T23:16:56+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2394974": "2026-11-12T23:16:56+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2396008": "2026-11-12T23:16:56+00:00",
@@ -151,6 +151,7 @@
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2429007": "2026-11-25T19:36:35+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2429074": "2026-11-25T20:32:02+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2437758": "2026-12-03T19:31:04+00:00",
+  "https://www.wowhead.com/forever/blue-tracker/topic/us/2438971": "2026-12-04T19:47:48+00:00",
   "https://www.wowhead.com/news=383145": "2026-11-12T23:16:56+00:00",
   "https://www.wowhead.com/news=383263": "2026-11-30T15:29:15+00:00",
   "https://www.wowhead.com/news=383781": "2026-11-12T23:16:56+00:00",
@@ -289,6 +290,8 @@
   "https://www.wowhead.com/news=384088": "2026-12-03T23:22:45+00:00",
   "https://www.wowhead.com/news=384091": "2026-12-04T01:36:39+00:00",
   "https://www.wowhead.com/news=384092": "2026-12-04T01:36:39+00:00",
-  "https://www.wowhead.com/news=384097": "2026-12-04T18:35:45+00:00"
+  "https://www.wowhead.com/news=384097": "2026-12-04T18:35:45+00:00",
+  "https://www.wowhead.com/news=384099": "2026-12-04T19:47:48+00:00",
+  "https://www.wowhead.com/news=384100": "2026-12-04T19:47:48+00:00"
  }
 }

@@ -1,8 +1,6 @@
 {
  "blue_titles": {
   "forum|about the wow forever patch 1.60.2 ptr category": "2026-12-15T18:00:32-06:00",
-  "forum|actions for blackmaw hold abuse - 17 november": "2026-11-17T12:38:30-06:00",
-  "forum|actions for blackmaw hold abuse - november 17": "2026-11-17T12:38:11-06:00",
   "forum|adjustments to consumables are now live - 11 december": "2026-12-11T16:09:07-06:00",
   "forum|adjustments to consumables are now live - december 11": "2026-12-11T16:09:00-06:00",
   "forum|alterac valley adjustments - 25 november": "2026-11-25T13:43:12-06:00",
@@ -79,7 +77,6 @@
   "https://www.wowhead.com/forever/blue-tracker/news/us/24320506": "2026-12-03T21:35:43+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/639885": "2026-11-12T23:16:56+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/642667": "2026-11-23T19:12:47+00:00",
-  "https://www.wowhead.com/forever/blue-tracker/topic/eu/643759": "2026-11-17T18:54:38+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/644354": "2026-11-19T17:42:00+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/645296": "2026-11-23T17:08:53+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/645939": "2026-11-25T19:36:35+00:00",
@@ -99,7 +96,6 @@
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/651739": "2026-12-17T01:49:55+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/eu/651768": "2026-12-17T01:49:55+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2403040": "2026-11-12T23:16:56+00:00",
-  "https://www.wowhead.com/forever/blue-tracker/topic/us/2419757": "2026-11-17T18:54:38+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2422535": "2026-11-19T17:42:00+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2426335": "2026-11-23T17:08:53+00:00",
   "https://www.wowhead.com/forever/blue-tracker/topic/us/2429007": "2026-11-25T19:36:35+00:00",
@@ -127,10 +123,6 @@
   "https://www.wowhead.com/news=383890": "2026-11-20T16:17:54+00:00",
   "https://www.wowhead.com/news=383896": "2026-11-19T15:39:40+00:00",
   "https://www.wowhead.com/news=383902": "2026-11-19T14:39:48+00:00",
-  "https://www.wowhead.com/news=383905": "2026-11-17T15:50:21+00:00",
-  "https://www.wowhead.com/news=383906": "2026-11-17T16:55:54+00:00",
-  "https://www.wowhead.com/news=383909": "2026-11-17T18:54:38+00:00",
-  "https://www.wowhead.com/news=383910": "2026-11-17T18:54:38+00:00",
   "https://www.wowhead.com/news=383912": "2026-11-18T00:29:07+00:00",
   "https://www.wowhead.com/news=383914": "2026-11-18T04:45:50+00:00",
   "https://www.wowhead.com/news=383917": "2026-11-18T16:44:10+00:00",
@@ -272,6 +264,7 @@
   "https://www.wowhead.com/news=384268": "2026-12-17T01:49:55+00:00",
   "https://www.wowhead.com/news=384272": "2026-12-17T01:49:55+00:00",
   "https://www.wowhead.com/news=384273": "2026-12-17T07:51:51+00:00",
-  "https://www.wowhead.com/news=384276": "2026-12-17T07:51:51+00:00"
+  "https://www.wowhead.com/news=384276": "2026-12-17T07:51:51+00:00",
+  "https://www.wowhead.com/news=384281": "2026-12-17T19:35:58+00:00"
  }
 }
